@@ -1,1 +1,1 @@
-FROM traefik/whoami
+FROM docker.io/traefik/whoami
